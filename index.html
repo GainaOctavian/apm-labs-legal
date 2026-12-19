@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APM Labs — Legal &amp; Privacy Hub</title>
+  <meta name="description" content="Official privacy policies, terms of use, and security disclosures for software built by APM Labs." />
+  <link rel="icon" type="image/png" href="./assets/apm-labs-icon.png" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #111115;
+      --surface-hover: #18181f;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #8b5cf6;
+      --accent-soft: rgba(139, 92, 246, 0.14);
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background:
+        radial-gradient(circle at 80% 0%, rgba(124, 58, 237, 0.16), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 9, 11, 0.85);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid rgba(167, 139, 250, 0.35);
+    }
+    .brand span { color: #a78bfa; }
+    .nav-tag {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #c4b5fd;
+      background: var(--accent-soft);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    main {
+      max-width: 880px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+      flex: 1;
+    }
+    .hero { margin-bottom: 42px; }
+    .hero h1 {
+      font-size: 38px;
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 640px;
+    }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+    .principle {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .principle strong {
+      display: block;
+      font-size: 14px;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+    .principle span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+    .product-card:hover {
+      border-color: rgba(139, 92, 246, 0.5);
+      background: var(--surface-hover);
+    }
+    .product-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 500px;
+    }
+    .product-info img {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      flex-shrink: 0;
+    }
+    .product-info h2 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .product-info p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .doc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 150ms ease, border-color 150ms ease;
+    }
+    .btn-primary {
+      background: #7c3aed;
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-secondary {
+      background: #18181b;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { border-color: #52525b; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: #c4b5fd; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="./index.html">
+        <img src="./assets/apm-labs-icon.png" alt="APM Labs" />
+        APM <span>Labs</span>
+      </a>
+      <span class="nav-tag">Legal &amp; Privacy</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Legal Documents &amp; Privacy Policies</h1>
+      <p>Plain-language privacy disclosures and terms of use for Chrome extensions and developer utilities built by APM Labs.</p>
+    </section>
+
+    <section class="principles">
+      <div class="principle">
+        <strong>100% Local Processing</strong>
+        <span>Our browser extensions run directly on your device without sending your files or pages to remote servers.</span>
+      </div>
+      <div class="principle">
+        <strong>Zero Tracking</strong>
+        <span>No third-party analytics SDKs, ad networks, or behavioral telemetry bundled into our tools.</span>
+      </div>
+      <div class="principle">
+        <strong>Minimal Permissions</strong>
+        <span>Permissions are scoped strictly to explicit user actions and explained clearly in every policy.</span>
+      </div>
+    </section>
+
+    <div class="section-label">Published Products</div>
+
+    <div class="product-card">
+      <div class="product-info">
+        <img src="./assets/umbramail-icon.png" alt="UmbraMail" />
+        <div>
+          <h2>UmbraMail</h2>
+          <p>Deterministic Email Dark Mode Simulator &amp; Logo Contrast Auto-Fixer for Chrome Side Panel.</p>
+        </div>
+      </div>
+      <div class="doc-links">
+        <a class="btn btn-primary" href="./umbramail/privacy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="./umbramail/terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 APM Labs. All rights reserved. &middot;
+    <a href="https://github.com/GainaOctavian/apm-labs-legal/issues">Report an issue or contact support</a>
+  </footer>
+</body>
+</html>
