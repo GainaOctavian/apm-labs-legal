@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GhostKey Privacy Notice — APM Labs</title>
+  <meta name="description" content="Privacy Notice for GhostKey Desktop App and GhostKey IDE Companion Extensions by APM Labs. Verifiably 100% offline, zero network DLLs, RAM-only secret vault." />
+  <link rel="icon" type="image/svg+xml" href="../assets/ghostkey-icon.svg" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #111115;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #fb923c;
+      --green-bg: rgba(16, 185, 129, 0.12);
+      --green-border: rgba(52, 211, 153, 0.35);
+      --green-text: #6ee7b7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 9, 11, 0.9);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 15px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 16px;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .brand span { color: var(--accent); }
+    .back-link { font-size: 13px; color: var(--muted); text-decoration: none; }
+    .back-link:hover { color: #fff; }
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+      flex: 1;
+    }
+    .doc-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .doc-header img { width: 52px; height: 52px; border-radius: 13px; }
+    .doc-header h1 {
+      font-size: 32px;
+      font-weight: 850;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .meta { font-size: 14px; color: var(--muted); margin-top: 4px; }
+    .summary-box {
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 24px 0 36px;
+      color: var(--green-text);
+      font-size: 15px;
+    }
+    .summary-box strong { color: #ecfdf5; }
+    h2 {
+      font-size: 20px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      margin: 34px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { color: #d4d4d8; margin-bottom: 14px; font-size: 15px; }
+    ul { margin: 8px 0 18px 22px; color: #d4d4d8; font-size: 15px; }
+    li { margin-bottom: 8px; }
+    li strong { color: #fff; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: #18181b;
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #fed7aa;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface); color: #fff; font-weight: 700; }
+    td { color: #d4d4d8; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="../index.html">
+        <img src="../assets/apm-labs-icon.png" alt="APM Labs" />
+        APM <span>Labs</span>
+      </a>
+      <a class="back-link" href="../index.html">&larr; All Legal Docs</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="doc-header">
+      <img src="../assets/ghostkey-icon.svg" alt="GhostKey" />
+      <div>
+        <h1>GhostKey Privacy Notice</h1>
+        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 20, 2026 &middot; Covers Desktop App &amp; IDE Companion Extensions</div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <strong>Short Version:</strong> GhostKey (both the native desktop app and its bundled IDE companion extensions) runs <strong>100% offline on your machine</strong>. The desktop binary links <strong>zero network libraries</strong>, opens <strong>zero network ports</strong>, collects <strong>zero telemetry</strong>, and stores <strong>zero secrets on disk</strong>. Detected secrets live strictly in volatile RAM and are cryptographically zeroized when expired, wiped, or when your screen locks.
+    </div>
+
+    <h2>1. GhostKey Desktop Application (Windows, macOS, Linux)</h2>
+    <p>GhostKey is designed as an air-gapped security utility. You can independently inspect the compiled binary (via in-app <em>Verify Local-Only</em>, <code>dumpbin</code>, <code>otool</code>, or <code>ldd</code>) to confirm that no networking libraries (such as <code>ws2_32.dll</code> or <code>winhttp.dll</code>) are loaded.</p>
+    <ul>
+      <li><strong>Clipboard &amp; RAM-Only Vault:</strong> GhostKey listens to local OS clipboard updates to detect API keys, tokens, credentials, and high-entropy secrets. Detected raw values are mapped to readable placeholders (e.g., <code>{{STRIPE_KEY_1}}</code>) strictly in volatile RAM using <code>zeroize</code> memory buffers. Raw secrets are automatically wiped on TTL expiry, screen lock/sleep, manual panic wipe, or app exit. <strong>Raw secrets are never written to disk, logs, or clipboard history.</strong></li>
+      <li><strong>Window Title &amp; Process Inspection (In-Memory Only):</strong> To apply per-app and per-tab policies (e.g., allowing pass-through on <code>localhost</code> while auto-masking AI chats and detecting active Zoom/Meet/Teams/Discord/OBS sessions), GhostKey reads foreground window titles and process names strictly in memory. Window titles and running process lists are never persisted to disk or transmitted anywhere.</li>
+      <li><strong>On-Air Screen-Share Cloak &amp; FOIA Veil:</strong> When On-Air protection is active, GhostKey marks its own window excluded from OS capture (<code>WDA_EXCLUDEFROMCAPTURE</code> on Windows / equivalent OS APIs) and can display a local On-Air FOIA Veil overlay over sensitive <code>.env</code> or API-key windows. No screenshots or screen recordings are ever captured or stored by GhostKey.</li>
+      <li><strong>External Links:</strong> The only action that leaves GhostKey is opening your default web browser when you explicitly click an outbound link (such as <em>Get Pro Key</em> or legal documentation).</li>
+    </ul>
+
+    <h2 id="ide-extension">2. GhostKey IDE Companion Extensions</h2>
+    <p>GhostKey includes optional, app-bundled companion extensions for supported IDEs (VS Code, Cursor, Windsurf, VSCodium, JetBrains IDEs, Visual Studio, and Neovim). Companion extensions are installed solely through the GhostKey desktop application and are controlled exclusively by your local GhostKey desktop state.</p>
+    <ul>
+      <li><strong>Read-Only Visual Redaction (0 Bytes Modified on Disk):</strong> While GhostKey is On-Air, the companion extension applies purely visual editor decorations/overlays/folds over detected secret values inside open editor buffers. <strong>It never edits, rewrites, or saves your source files</strong>, and produces zero Git diffs.</li>
+      <li><strong>Zero Network &amp; Zero Telemetry:</strong> Companion extensions contain no analytics, no crash reporters, no Marketplace auto-updaters, and make zero network requests.</li>
+      <li><strong>Local Signed-Lease Bridge Only:</strong> The companion extension reads only the local signed status bridge file (<code>on_air_state.json</code>) written by your running GhostKey desktop app and refreshes a tiny local heartbeat file (<code>vscode_shield_active.json</code>, deleted when the IDE closes) so GhostKey knows inline editor redaction is active.</li>
+    </ul>
+
+    <h2>3. Exact Local Files Written to Disk</h2>
+    <p>GhostKey stores only non-secret configuration and local IPC metadata inside your OS user configuration folder (<code>%APPDATA%\APM Labs\GhostKey\</code> on Windows, <code>~/Library/Application Support/APM Labs/GhostKey/</code> on macOS, <code>~/.config/APM Labs/GhostKey/</code> on Linux):</p>
+    <table>
+      <thead>
+        <tr>
+          <th>File / Entry</th>
+          <th>Purpose</th>
+          <th>Contains Secrets?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>config.json</code></td>
+          <td>User preferences, custom app/tab rules, detector toggles, and optional offline Ed25519 license key (<code>GK1-...</code>).</td>
+          <td><strong>No</strong> (never stores clipboard secrets; license keys are stripped on Team Profile export).</td>
+        </tr>
+        <tr>
+          <td><code>on_air_state.json</code></td>
+          <td>Local 60-second signed On-Air lease (<code>on_air</code>, PID, expiry, active pattern rules) read by IDE companion extensions.</td>
+          <td><strong>No</strong> (cleared to <code>on_air: false</code> on exit).</td>
+        </tr>
+        <tr>
+          <td><code>vscode_shield_active.json</code></td>
+          <td>Local IDE heartbeat (<code>pid</code>, <code>active</code>, timestamp) so the native FOIA Veil defers to inline IDE redaction.</td>
+          <td><strong>No</strong> (deleted on IDE close).</td>
+        </tr>
+        <tr>
+          <td>OS Startup Entry (optional)</td>
+          <td>Created only if you explicitly enable <em>Launch at startup</em> in Settings.</td>
+          <td><strong>No</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Third-Party Payments &amp; Offline Licensing</h2>
+    <p>Purchasing a Personal Pro or Team license occurs outside the GhostKey application through our third-party Merchant of Record (such as Polar.sh or Lemon Squeezy), which processes payment details, billing email, and applicable taxes under its own privacy policy. APM Labs receives only order confirmation metadata needed to generate and deliver your offline-verifiable <code>GK1-...</code> Ed25519 license key. GhostKey never phones home to validate your license.</p>
+
+    <h2>5. Changes &amp; Contact</h2>
+    <p>Material changes to this Privacy Notice will be posted on this page with an updated effective date. For privacy questions or security reports, contact APM Labs at <a href="https://github.com/GainaOctavian/apm-labs-legal/issues">github.com/GainaOctavian/apm-labs-legal/issues</a>.</p>
+  </main>
+
+  <footer>
+    &copy; 2026 APM Labs &middot;
+    <a href="./terms.html">GhostKey Terms of Use</a> &middot;
+    <a href="../index.html">APM Labs Legal Hub</a>
+  </footer>
+</body>
+</html>
