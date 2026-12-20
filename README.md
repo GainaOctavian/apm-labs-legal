@@ -1,11 +1,19 @@
 # APM Labs — Legal & Privacy Documents
 
-Public legal documentation hub for software published by **APM Labs**.
+Public legal documentation hub for software published by **APM Labs** (`https://legal.apmlabs.dev/`).
+
+## GhostKey (Desktop App & IDE Companions)
+- **Privacy Notice:** https://legal.apmlabs.dev/ghostkey/privacy.html
+- **Terms of Use:** https://legal.apmlabs.dev/ghostkey/terms.html
 
 ## UmbraMail (Chrome Extension)
-- **Web Privacy Policy (GitHub Pages):** https://gainaoctavian.github.io/apm-labs-legal/umbramail/privacy.html
-- **Web Terms of Use (GitHub Pages):** https://gainaoctavian.github.io/apm-labs-legal/umbramail/terms.html
+- **Privacy Policy:** https://legal.apmlabs.dev/umbramail/privacy.html
+- **Terms of Use:** https://legal.apmlabs.dev/umbramail/terms.html
 - **Markdown Privacy Policy:** [umbramail/PRIVACY.md](./umbramail/PRIVACY.md)
+
+## Contact
+- **Support:** support@apmlabs.dev
+- **Studio:** https://apmlabs.dev
 
 ---
 &copy; 2026 APM Labs. All rights reserved.
