@@ -20,4 +20,4 @@ Nothing. UmbraMail does not have analytics, telemetry, user accounts, or externa
 - `host_permissions` & `optional_host_permissions`: lets the local service worker fetch email images for contrast checks without hitting browser CORS errors. Unknown image domains are only requested if you click **Grant CDN Access**.
 
 ## Contact
-If you have questions or spot a security issue, contact APM Labs through the Chrome Web Store developer contact email or open a ticket at https://github.com/GainaOctavian/apm-labs-legal/issues.
+If you have questions or spot a security issue, contact APM Labs through the Chrome Web Store developer contact email or open a ticket at https://github.com/apmlabsdev/apm-labs-legal/issues.
