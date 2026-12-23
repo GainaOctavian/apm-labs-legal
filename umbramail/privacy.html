@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>UmbraMail Privacy Policy — APM Labs</title>
-  <meta name="description" content="Privacy Policy for the UmbraMail Chrome Extension by APM Labs. 100% local processing, zero data collection." />
+  <meta name="description" content="Privacy Policy for the UmbraMail Chrome Extension by APM Labs. No data collection. What is loaded from the internet and what is saved on your computer." />
   <link rel="icon" type="image/png" href="../assets/umbramail-icon.png" />
   <style>
     :root {
@@ -170,25 +170,41 @@
       <img src="../assets/umbramail-icon.png" alt="UmbraMail" />
       <div>
         <h1>UmbraMail Privacy Policy</h1>
-        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 19, 2026</div>
+        <div class="meta">Publisher: APM Labs &middot; Last updated: December 23, 2026</div>
       </div>
     </div>
 
     <div class="summary-box">
-      <strong>Short version:</strong> UmbraMail runs 100% locally inside your Chrome browser. Your email HTML, images, logos, and QA reports never leave your computer, and we do not collect, transmit, or sell any personal or browsing data.
+      <strong>Short version:</strong> UmbraMail works inside your browser. APM Labs never receives your emails, your images or any other data from the extension.
     </div>
+    <p>This text describes version 0.5.0 and later. Version 0.4.0 also loads tracking pixels in its preview, and does not have the "Delete saved data" setting.</p>
 
-    <h2>1. Data We Collect</h2>
-    <p><strong>None.</strong> UmbraMail has no user accounts, no analytics scripts, no telemetry beacons, and no backend servers that receive your email content or browsing history.</p>
+    <h2>1. What we collect</h2>
+    <p><strong>Nothing.</strong> UmbraMail has no analytics, no telemetry, no user accounts and no server of ours. Previews, <code>.eml</code> reading, image checks, image repairs, ZIP files and reports are all made on your computer.</p>
     <ul>
-      <li><strong>Local processing only:</strong> Dark mode color simulation, <code>.eml</code> file parsing, image contrast auditing, Canvas PNG fixes (Halo, Cutout, Pill), ZIP bundling, and full-height QA reports execute strictly inside your browser.</li>
-      <li><strong>No passive background scraping:</strong> UmbraMail does not inject content scripts into every website you visit. Page reading happens only when you explicitly click <strong>Capture</strong> or <strong>Pick Element</strong> inside the Side Panel.</li>
-      <li><strong>Tracking pixel protection:</strong> Standard <code>1&times;1</code> open-tracking pixels inside email HTML are automatically skipped during image auditing so inspecting a campaign does not fire artificial open events.</li>
-      <li><strong>Local device storage:</strong> Chrome's <code>chrome.storage.local</code> API is used exclusively on your computer to remember your last previewed email and UI settings across Side Panel sessions. You can clear this data at any time via the Reset button or Chrome extension settings.</li>
+      <li><strong>Reads a page only when you ask:</strong> UmbraMail puts no scripts into the pages you visit. It reads the current tab, including the email previews inside it, only when you click <strong>Capture</strong> or <strong>Pick</strong>.</li>
     </ul>
 
-    <h2>2. Chrome Permissions Explained</h2>
-    <p>UmbraMail requests only the minimum permissions required to preview and repair email templates directly alongside your email service provider:</p>
+    <h2>2. What is loaded from the internet</h2>
+    <p>An email usually links to images and other files on the sender's or email tool's servers. To show and check the email, UmbraMail loads them from there, the same way a browser does.</p>
+    <ul>
+      <li><strong>Image check:</strong> each image is downloaded from its own address. If you have cookies for that site in Chrome, they can be sent with the request, so images that need a sign-in can load.</li>
+      <li><strong>Preview and report:</strong> these also load what the email itself links to, such as background images, fonts and style sheets. A report you download and send does the same on the reader's computer.</li>
+      <li><strong>Tracking pixels:</strong> <code>1x1</code> images and images from tracking addresses UmbraMail knows are replaced and not loaded. Another kind of tracker, such as a background image or an address UmbraMail does not know, can still load and count as an open.</li>
+    </ul>
+    <p>The servers that hold these files see a normal request, with your IP address.</p>
+
+    <h2>3. What is saved on your computer</h2>
+    <p>UmbraMail uses <code>chrome.storage.local</code>, which stays in your Chrome profile. It saves:</p>
+    <ul>
+      <li>the last email you opened (up to 350,000 characters), its name and the address of its page</li>
+      <li>the images you repaired in it (up to about 4 MB)</li>
+      <li>the client and the view you chose</li>
+      <li>your settings, including saved brand styles and your logo and names for the report, if you use those features</li>
+    </ul>
+    <p><strong>Settings &gt; Delete saved data</strong> removes the email, the repaired images and your settings, and opens the demo email. Only the chosen client and view stay. Removing the extension deletes everything. Files you download stay where you saved them.</p>
+
+    <h2>4. Why each permission is requested</h2>
     <table>
       <thead>
         <tr>
@@ -197,32 +213,21 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td><code>activeTab</code> &amp; <code>scripting</code></td>
-          <td>Reads the rendered email HTML (including nested preview iframes) from the active tab only when you click <strong>Capture</strong> or <strong>Pick Element</strong>.</td>
-        </tr>
-        <tr>
-          <td><code>sidePanel</code></td>
-          <td>Displays the UmbraMail dark mode preview and QA workspace in Chrome's Side Panel next to editors like Klaviyo, HubSpot, Mailchimp, or Gmail.</td>
-        </tr>
-        <tr>
-          <td><code>storage</code></td>
-          <td>Stores your local preferences and most recently captured email template on your device via <code>chrome.storage.local</code>.</td>
-        </tr>
-        <tr>
-          <td><code>host_permissions</code> &amp; <code>optional_host_permissions</code></td>
-          <td>Allows the local extension service worker to fetch email images hosted on ESP CDNs so the local HTML5 Canvas engine can measure pixel contrast and generate fixed PNGs without browser CORS errors. Unlisted image domains are only requested if you explicitly click <strong>Grant CDN Access</strong>.</td>
-        </tr>
+        <tr><td><code>activeTab</code> &amp; <code>scripting</code></td><td>Read the email from the tab when you click <strong>Capture</strong> or <strong>Pick</strong>.</td></tr>
+        <tr><td><code>sidePanel</code></td><td>Shows UmbraMail next to your email editor.</td></tr>
+        <tr><td><code>storage</code></td><td>Saves the data listed above on your computer.</td></tr>
+        <tr><td><code>host_permissions</code> &amp; <code>optional_host_permissions</code></td><td>Let UmbraMail read emails and download their images for the check on common email tools, image servers and <code>localhost</code>. For any other image address, Chrome asks you first, and only after you click <strong>Allow images from this address</strong>.</td></tr>
       </tbody>
     </table>
+    <p><strong>Feedback</strong> and <strong>Rate</strong> open a web page only when you click them. UmbraMail adds no data about you or your email to those links.</p>
 
-    <h2>3. Third-Party Sharing &amp; Limited Use Compliance</h2>
+    <h2>5. Third-Party Sharing &amp; Limited Use Compliance</h2>
     <p>APM Labs does not sell, rent, or transfer user data to any third parties. Because UmbraMail collects no user data and operates locally, no personal data is stored on external servers or used for advertising, profiling, or creditworthiness determinations.</p>
 
-    <h2>4. Changes to This Policy</h2>
+    <h2>6. Changes to This Policy</h2>
     <p>If future versions of UmbraMail introduce optional features that require network access (such as optional license key verification for paid plans), this Privacy Policy will be updated transparently prior to release with an updated effective date.</p>
 
-    <h2>5. Contact &amp; Security Reports</h2>
+    <h2>7. Contact &amp; Security Reports</h2>
     <p>If you have questions about this Privacy Policy or wish to report a security concern, email APM Labs at <a href="mailto:support@apmlabs.dev">support@apmlabs.dev</a> or open a support ticket at <a href="https://github.com/apmlabsdev/apm-labs-legal/issues">github.com/apmlabsdev/apm-labs-legal/issues</a>.</p>
   </main>
 
