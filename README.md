@@ -11,7 +11,7 @@ Public legal documentation hub for software published by **APM Labs** (`https://
 - **Terms of Use:** https://legal.apmlabs.dev/umbramail/terms.html
 - **Markdown Privacy Policy:** [umbramail/PRIVACY.md](./umbramail/PRIVACY.md)
 
-## APM Labs Studio (internal YouTube API tool)
+## APM Labs Studio (internal YouTube and TikTok API tool)
 - **Privacy Policy:** https://legal.apmlabs.dev/studio/privacy.html
 - **Terms of Service:** https://legal.apmlabs.dev/studio/terms.html
 

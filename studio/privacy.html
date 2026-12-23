@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APM Labs Studio Privacy Policy — APM Labs</title>
-  <meta name="description" content="Privacy Policy for APM Labs Studio, the internal publishing tool APM Labs uses to manage its own YouTube channel through the YouTube API Services." />
+  <meta name="description" content="Privacy Policy for APM Labs Studio, the internal publishing tool APM Labs uses to manage its own YouTube channel and read its own TikTok statistics." />
   <link rel="canonical" href="https://legal.apmlabs.dev/studio/privacy.html" />
   <link rel="icon" type="image/png" href="../favicon-96.png" />
   <style>
@@ -131,6 +131,7 @@
       font-size: 13px;
       color: var(--muted);
     }
+    h3 { font-size: 1.05rem; margin: 20px 0 8px; color: var(--text); }
   </style>
 </head>
 <body>
@@ -149,19 +150,20 @@
       <img src="../assets/apm-labs-icon.png" alt="APM Labs Studio" />
       <div>
         <h1>APM Labs Studio Privacy Policy</h1>
-        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 21, 2026</div>
+        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 23, 2026</div>
       </div>
     </div>
 
     <div class="summary-box">
-      <strong>Short version:</strong> APM Labs Studio is an internal command-line tool that APM Labs uses to manage <strong>its own</strong> YouTube channel (uploads, video details, comments and analytics). It runs only on the APM Labs owner's computer, keeps its Google sign-in token on that computer, has no servers, and never sells, shares or uses YouTube data for advertising.
+      <strong>Short version:</strong> APM Labs Studio is an internal command-line tool that APM Labs uses to manage <strong>its own</strong> YouTube channel (uploads, video details, comments and analytics) and to read the statistics of <strong>its own</strong> TikTok account. On TikTok it can only read. It runs on the APM Labs owner's computer, keeps its sign-in tokens there, has no public server, and never sells YouTube or TikTok data or uses it for advertising.
     </div>
 
     <h2>1. What APM Labs Studio Is</h2>
-    <p>APM Labs Studio (the &ldquo;App&rdquo;) is a private publishing tool operated by APM Labs (<a href="https://apmlabs.dev/">apmlabs.dev</a>). It connects to the <strong>YouTube API Services</strong> through Google OAuth so the studio can publish and maintain videos about its products (such as GhostKey and UmbraMail) on the APM Labs YouTube channel.</p>
-    <p>The App is not offered to the public. The only Google account that signs in to it is the account that owns the APM Labs YouTube channel. By using the App you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>APM Labs Studio (the &ldquo;App&rdquo;) is a private publishing tool operated by APM Labs (<a href="https://apmlabs.dev/">apmlabs.dev</a>). It connects to the <strong>YouTube API Services</strong> through Google OAuth so the studio can publish and maintain videos about its products (such as GhostKey and UmbraMail) on the APM Labs YouTube channel. It also connects to the <strong>TikTok API</strong> through TikTok Login Kit, to show the statistics of the APM Labs TikTok account (<a href="https://www.tiktok.com/@apm.labs">@apm.labs</a>).</p>
+    <p>The App is not offered to the public. The only accounts that sign in to it are the Google account that owns the APM Labs YouTube channel and the APM Labs TikTok account. By using the App you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. For TikTok, the <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/en">TikTok Terms of Service</a> and the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> apply.</p>
 
-    <h2>2. Google Data the App Accesses</h2>
+    <h2>2. Data the App Accesses</h2>
+    <h3>Google and YouTube</h3>
     <p>When the channel owner signs in, the App requests these Google OAuth scopes and uses them only for the purposes listed:</p>
     <div class="table-wrap">
       <table>
@@ -189,23 +191,52 @@
     </div>
     <p>The App does not request access to Gmail, Google Drive, contacts, location or any other Google service, and it does not access other people's channels or private data.</p>
 
+    <h3>TikTok</h3>
+    <p>When the account owner signs in, the App requests these TikTok permissions. All of them are read-only:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 34%;">Scope</th>
+            <th>Data accessed &amp; purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>user.info.basic</code></td>
+            <td>The display name of the APM Labs account, to confirm that the right account is connected.</td>
+          </tr>
+          <tr>
+            <td><code>user.info.stats</code></td>
+            <td>The number of followers and likes of the APM Labs account.</td>
+          </tr>
+          <tr>
+            <td><code>video.list</code></td>
+            <td>The public videos of the APM Labs account: ID, title, description and the number of views, likes and comments. Used to see how product videos perform.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>With these permissions the App cannot post, edit or delete anything on TikTok. It does not read the text of TikTok comments, private messages, or data about viewers and followers.</p>
+
     <h2>3. How Data Is Used</h2>
     <ul>
-      <li><strong>Only to operate the APM Labs channel:</strong> every API call is made on behalf of the channel owner, for the actions described above.</li>
-      <li><strong>Public comments:</strong> comment text and the public display names of viewers who comment on APM Labs videos may be read so the studio can reply to them. They are shown to the owner and are not exported, profiled or combined with other data.</li>
-      <li><strong>No advertising, no selling:</strong> YouTube and Google data is never sold, rented, used for advertising, used to build user profiles, used to train AI models, or used to determine creditworthiness.</li>
+      <li><strong>Only for the APM Labs accounts:</strong> every API call is made on behalf of the account owner, for the actions described above.</li>
+      <li><strong>Public comments:</strong> comment text and the public display names of viewers who comment on APM Labs videos may be read so the studio can reply to them. They are shown to the owner in a private dashboard and are not published, profiled or combined with other data.</li>
+      <li><strong>No advertising, no selling:</strong> APM Labs never sells or rents YouTube, Google or TikTok data, and never uses it for advertising, to build user profiles, to train AI models, or to determine creditworthiness.</li>
     </ul>
 
     <h2>4. Storage, Retention &amp; Security</h2>
     <ul>
-      <li><strong>No servers:</strong> the App has no backend. API responses are processed in memory on the owner's computer and are not stored in any APM Labs database.</li>
-      <li><strong>OAuth token:</strong> the OAuth refresh token is stored in a single file inside the owner's user profile on that computer (<code>~/.apm-labs/youtube/token.json</code>), outside any source code repository, and is never published or shared.</li>
-      <li><strong>Retention:</strong> the token is kept until access is revoked. Analytics figures and API responses are not retained beyond the task they were requested for, except for summaries the owner chooses to save.</li>
-      <li><strong>Transport security:</strong> all requests to Google APIs use HTTPS.</li>
+      <li><strong>No public server:</strong> the App runs on the owner's computer and has no online database. Its results are shown in a private dashboard on that computer, which the owner can also open on their own phone through a private network, with an access key.</li>
+      <li><strong>Sign-in tokens:</strong> the Google and TikTok tokens and app keys are stored in two files inside the owner's user profile on that computer (<code>~/.apm-labs/youtube/token.json</code> and <code>~/.apm-labs/tiktok/token.json</code>), outside any source code repository, and are never published or shared.</li>
+      <li><strong>Retention:</strong> tokens are kept until access is revoked or the files are deleted. The dashboard keeps the results of its latest check, including recent YouTube comments that wait for a reply, and replaces them at the next check. It also keeps a history of totals (views per video, subscribers and followers) on the owner's computer, to show growth, until the owner deletes it.</li>
+      <li><strong>Transport security:</strong> all requests to the Google and TikTok APIs use HTTPS.</li>
     </ul>
 
     <h2>5. Sharing</h2>
-    <p>APM Labs does not share Google user data with any third party. Data is exchanged only between the owner's computer and Google's own APIs.</p>
+    <p>APM Labs does not sell or publish the data the App receives from Google or TikTok. The App itself exchanges data only with Google's and TikTok's own APIs.</p>
+    <p>One exception, for transparency: the owner uses an AI assistant (Claude, made by Anthropic) to help build and run the App. When the owner asks it for help, the assistant can see the App's results, such as view counts or a YouTube comment that waits for a reply, and Anthropic processes them under the <a href="https://www.anthropic.com/legal/privacy">terms and privacy policy</a> that apply to the owner's account.</p>
 
     <h2>6. Google API Services User Data Policy</h2>
     <p>APM Labs Studio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -213,12 +244,13 @@
     <h2>7. Revoking Access &amp; Deleting Data</h2>
     <ul>
       <li>Access can be revoked at any time from the Google Account permissions page: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Revoking access immediately invalidates the stored token.</li>
-      <li>Deleting the local token file removes all Google data the App holds.</li>
+      <li>TikTok access can be revoked at any time in the settings of the TikTok account, where connected apps are listed.</li>
+      <li>Deleting the local token files ends the App's access from that computer. Deleting the local dashboard files removes the saved results and history.</li>
       <li>To ask about or request deletion of any data related to the App, email <a href="mailto:support@apmlabs.dev">support@apmlabs.dev</a>; requests are handled within 30 days.</li>
     </ul>
 
     <h2>8. Changes to This Policy</h2>
-    <p>If the App starts using new Google scopes or handling data differently, this policy will be updated before that change, with a new effective date.</p>
+    <p>If the App starts using new Google or TikTok scopes or handling data differently, this policy will be updated before that change, with a new effective date.</p>
 
     <h2>9. Contact</h2>
     <p>APM Labs &middot; <a href="mailto:support@apmlabs.dev">support@apmlabs.dev</a> &middot; <a href="https://apmlabs.dev/">apmlabs.dev</a></p>
