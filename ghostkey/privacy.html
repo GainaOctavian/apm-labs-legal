@@ -150,7 +150,7 @@
       <img src="../assets/ghostkey-icon.svg" alt="GhostKey" />
       <div>
         <h1>GhostKey Privacy Notice</h1>
-        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 20, 2026 &middot; Covers Desktop App &amp; IDE Companion Extensions</div>
+        <div class="meta">Publisher: APM Labs &middot; Effective Date: December 26, 2026 &middot; Covers Desktop App &amp; IDE Companion Extensions</div>
       </div>
     </div>
 
@@ -163,7 +163,8 @@
     <ul>
       <li><strong>Clipboard &amp; RAM-Only Vault:</strong> GhostKey listens to local OS clipboard updates to detect API keys, tokens, credentials, and high-entropy secrets. Detected raw values are mapped to readable placeholders (e.g., <code>{{STRIPE_KEY_1}}</code>) strictly in volatile RAM using <code>zeroize</code> memory buffers. Raw secrets are automatically wiped on TTL expiry, screen lock/sleep, manual panic wipe, or app exit. <strong>Raw secrets are never written to disk, logs, or clipboard history.</strong></li>
       <li><strong>Window Title &amp; Process Inspection (In-Memory Only):</strong> To apply per-app and per-tab policies (e.g., allowing pass-through on <code>localhost</code> while auto-masking AI chats and detecting active Zoom/Meet/Teams/Discord/OBS sessions), GhostKey reads foreground window titles and process names strictly in memory. Window titles and running process lists are never persisted to disk or transmitted anywhere.</li>
-      <li><strong>On-Air Screen-Share Cloak &amp; FOIA Veil:</strong> When On-Air protection is active, GhostKey marks its own window excluded from OS capture (<code>WDA_EXCLUDEFROMCAPTURE</code> on Windows / equivalent OS APIs) and can display a local On-Air FOIA Veil overlay over sensitive <code>.env</code> or API-key windows. No screenshots or screen recordings are ever captured or stored by GhostKey.</li>
+      <li><strong>On-Air Screen-Share Cloak &amp; FOIA Veil:</strong> When On-Air protection is active, GhostKey marks its own window excluded from OS capture (<code>WDA_EXCLUDEFROMCAPTURE</code> on Windows / equivalent OS APIs) and can display a local On-Air FOIA Veil overlay over sensitive <code>.env</code> or API-key windows. GhostKey never saves or sends screenshots or screen recordings.</li>
+      <li><strong>Optional Screen Checks (Windows, Off by Default):</strong> Two experimental switches in Settings work only while On-Air is active. <em>Cover any window that shows a secret</em> reads the text of the windows visible on your screen through the Windows accessibility interface, to find secrets in it. Known password managers are not read, and each text is wiped from memory after the check. <em>Safe screen for calls and streams</em> also copies the picture of your main screen into memory while it is open, and shows it, after these checks, in a window that you can share. Neither the text nor the pictures are written to disk or sent anywhere by GhostKey. What you share in a call goes through your call or streaming app, as with any window.</li>
       <li><strong>External Links:</strong> The only action that leaves GhostKey is opening your default web browser when you explicitly click an outbound link (such as <em>Get Pro Key</em> or legal documentation).</li>
     </ul>
 
