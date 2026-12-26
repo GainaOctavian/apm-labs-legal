@@ -169,10 +169,10 @@
     </ul>
 
     <h2 id="ide-extension">2. GhostKey IDE Companion Extensions</h2>
-    <p>GhostKey includes optional, app-bundled companion extensions for supported IDEs (VS Code, Cursor, Windsurf, VSCodium, JetBrains IDEs, Visual Studio, and Neovim). Companion extensions are installed solely through the GhostKey desktop application and are controlled exclusively by your local GhostKey desktop state.</p>
+    <p>GhostKey includes optional companion extensions for supported IDEs (VS Code, Cursor, Windsurf, VSCodium, JetBrains IDEs, Visual Studio, and Neovim). You install them from the GhostKey desktop application. The VS Code one is also on the Visual Studio Marketplace. All of them are controlled only by your local GhostKey desktop state.</p>
     <ul>
       <li><strong>Read-Only Visual Redaction (0 Bytes Modified on Disk):</strong> While GhostKey is On-Air, the companion extension applies purely visual editor decorations/overlays/folds over detected secret values inside open editor buffers. <strong>It never edits, rewrites, or saves your source files</strong>, and produces zero Git diffs.</li>
-      <li><strong>Zero Network &amp; Zero Telemetry:</strong> Companion extensions contain no analytics, no crash reporters, no Marketplace auto-updaters, and make zero network requests.</li>
+      <li><strong>Zero Network &amp; Zero Telemetry:</strong> Companion extensions contain no analytics, no crash reporters and no updater of their own, and make zero network requests. If you install the extension from the Visual Studio Marketplace, VS Code itself downloads and updates it, under Microsoft's terms and privacy statement.</li>
       <li><strong>Local Signed-Lease Bridge Only:</strong> The companion extension reads only the local signed status bridge file (<code>on_air_state.json</code>) written by your running GhostKey desktop app and refreshes a tiny local heartbeat file (<code>vscode_shield_active.json</code>, deleted when the IDE closes) so GhostKey knows inline editor redaction is active.</li>
     </ul>
 
